@@ -15,7 +15,7 @@ https://hub.docker.com/r/ts3mb/ts3musicbot/</Overview>
   <Category/>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL/>
-  <Icon>https://www.ts3musicbot.net/linkus/ts3musicbot2.png</Icon>
+  <Icon>https://raw.githubusercontent.com/7oasty/unraid-templates/main/images/ts3musicbot-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
